@@ -1,0 +1,1726 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RIYA ROY — Senior Menswear Designer & Design Manager</title>
+    <meta name="description" content="Editorial portfolio of Riya Roy — Senior Menswear Designer & Design Manager specializing in Knitwear, Commercial Range Architecture, and AI-Driven Fashion Storytelling.">
+
+    <!-- Editorial Google Fonts: Cormorant Garamond (High-Fashion Serif) & Plus Jakarta Sans (Clean Modern Sans) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Custom Editorial Design Tokens & Utilities -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        alabaster: '#FAF8F5',
+                        cotton: '#F3EFEA',
+                        charcoal: '#141414',
+                        espresso: '#1E242B',
+                        camel: '#B87D4B',
+                        terracotta: '#9E5E35',
+                        stone: '#6E6A63',
+                        hairline: '#E2DDD5',
+                    },
+                    fontFamily: {
+                        serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+                    },
+                    letterSpacing: {
+                        'editorial': '0.22em',
+                        'wide-caps': '0.16em',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Tactile Weave & Stitch Detailing */
+        body {
+            background-color: #FAF8F5;
+            color: #141414;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Subtle Woven Linen Paper Texture Overlay */
+        .linen-grain {
+            background-image: radial-gradient(rgba(20, 20, 20, 0.04) 1px, transparent 0);
+            background-size: 20px 20px;
+        }
+
+        /* Fine Tailor Stitch Divider */
+        .stitch-line {
+            border-top: 1px dashed #C7BEB2;
+        }
+
+        /* Lookbook Image Frame Hover */
+        .lookbook-card .lookbook-visual {
+            transition: transform 0.85s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .lookbook-card:hover .lookbook-visual {
+            transform: scale(1.03);
+        }
+
+        /* Custom Scrollbar for Editorial Polish */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #FAF8F5;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #C7BEB2;
+            border-radius: 3px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #B87D4B;
+        }
+
+        /* Subtle Reveal Animation */
+        .reveal {
+            opacity: 0;
+            transform: translateY(22px);
+            transition: opacity 0.85s cubic-bezier(0.16, 1, 0.3, 1), transform 0.85s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Print / CV View Optimization */
+        @media print {
+            .no-print { display: none !important; }
+            body { background: #FFFFFF !important; }
+        }
+    </style>
+</head>
+<body class="linen-grain selection:bg-camel selection:text-white">
+
+    <!-- Top Atelier Dispatch Banner -->
+    <div class="bg-espresso text-alabaster text-[11px] tracking-editorial uppercase py-2.5 px-4 text-center font-medium border-b border-white/10">
+        Bengaluru, India &bull; 7.5+ Years Menswear &amp; Knitwear Leadership &bull; Available for Senior Design &amp; Design Manager Roles
+    </div>
+
+    <!-- Navigation Header -->
+    <header class="sticky top-0 z-40 bg-alabaster/95 backdrop-blur-md border-b border-hairline">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 h-20 flex items-center justify-between">
+            <!-- Brand Monogram / Masthead -->
+            <a href="#top" class="flex items-center gap-3 group">
+                <span class="w-9 h-9 rounded-full border border-charcoal flex items-center justify-center font-serif text-lg tracking-wider group-hover:bg-charcoal group-hover:text-alabaster transition-colors">
+                    RR
+                </span>
+                <div>
+                    <span class="font-serif text-2xl tracking-wider font-semibold block leading-none">RIYA ROY</span>
+                    <span class="text-[10px] uppercase tracking-editorial text-stone block mt-1">Menswear Atelier</span>
+                </div>
+            </a>
+
+            <!-- Desktop Editorial Menu -->
+            <nav class="hidden md:flex items-center gap-8 text-xs uppercase tracking-wide-caps font-medium text-charcoal/80">
+                <a href="#collections" class="hover:text-camel transition-colors py-2">01. Collections</a>
+                <a href="#experience" class="hover:text-camel transition-colors py-2">02. Experience</a>
+                <a href="#atelier-craft" class="hover:text-camel transition-colors py-2">03. Craft Matrix</a>
+                <a href="#recognition" class="hover:text-camel transition-colors py-2">04. Recognition</a>
+                <a href="#contact" class="hover:text-camel transition-colors py-2">05. Executive Note</a>
+            </nav>
+
+            <!-- Action Trigger -->
+            <div class="flex items-center gap-3">
+                <button onclick="openResumeModal()" class="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 rounded-full border border-charcoal text-xs uppercase tracking-wide-caps font-medium hover:bg-charcoal hover:text-alabaster transition-all">
+                    <span>Dossier &amp; CV</span>
+                </button>
+                <a href="#contact" class="px-5 py-2.5 rounded-full bg-charcoal text-alabaster text-xs uppercase tracking-wide-caps font-medium hover:bg-camel transition-colors">
+                    Inquire
+                </a>
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" aria-label="Open Navigation" class="md:hidden p-2.5 rounded-lg border border-hairline text-charcoal hover:bg-cotton">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 7h16M4 12h16M4 17h10"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Drawer Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-alabaster border-b border-hairline px-6 py-6 space-y-4">
+            <a href="#collections" class="block text-xs uppercase tracking-wide-caps py-2 border-b border-hairline/60" onclick="toggleMobileMenu()">01. Curated Collections</a>
+            <a href="#experience" class="block text-xs uppercase tracking-wide-caps py-2 border-b border-hairline/60" onclick="toggleMobileMenu()">02. Career Trajectory</a>
+            <a href="#atelier-craft" class="block text-xs uppercase tracking-wide-caps py-2 border-b border-hairline/60" onclick="toggleMobileMenu()">03. Atelier Craft Matrix</a>
+            <a href="#recognition" class="block text-xs uppercase tracking-wide-caps py-2 border-b border-hairline/60" onclick="toggleMobileMenu()">04. Recognition &amp; Education</a>
+            <a href="#contact" class="block text-xs uppercase tracking-wide-caps py-2" onclick="toggleMobileMenu()">05. Executive Cover Note &amp; Contact</a>
+            <button onclick="toggleMobileMenu(); openResumeModal();" class="w-full mt-2 py-3 rounded-full border border-charcoal text-xs uppercase tracking-wide-caps font-medium">
+                View Complete CV &amp; Contact Sheet
+            </button>
+        </div>
+    </header>
+
+    <!-- =====================================================================
+         SECTION 1: HERO LOOKBOOK EDITORIAL HEADER
+    ====================================================================== -->
+    <section id="top" class="relative pt-10 pb-20 lg:pt-16 lg:pb-28 border-b border-hairline">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
+            <!-- Issue Line -->
+            <div class="flex flex-wrap items-center justify-between gap-4 pb-8 mb-10 border-b border-hairline text-[11px] uppercase tracking-editorial text-stone">
+                <span>Portfolio Dossier &mdash; Vol. 2026</span>
+                <span class="hidden sm:inline">Knitwear Architecture &bull; Graphic Apparel &bull; AI Runway Narratives</span>
+                <span>NIFT Kolkata Alumna</span>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+                <!-- Left Editorial Typography Column -->
+                <div class="lg:col-span-7 space-y-7">
+                    <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-cotton border border-hairline text-[11px] uppercase tracking-wide-caps text-espresso font-medium">
+                        <span class="w-2 h-2 rounded-full bg-camel"></span>
+                        Senior Menswear Designer &amp; Design Manager
+                    </div>
+
+                    <h1 class="font-serif text-5xl sm:text-6xl lg:text-[74px] font-medium leading-[0.98] tracking-tight text-charcoal">
+                        RIYA ROY
+                        <span class="block italic font-normal text-3xl sm:text-4xl lg:text-[42px] text-camel mt-3">
+                            Knitwear Craft, Commercial Strategy &amp; Visual Storytelling.
+                        </span>
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-charcoal/80 leading-relaxed max-w-2xl font-light">
+                        “7.5+ years bridging tactile knitwear construction, commercial menswear strategy, and AI-driven fashion storytelling—from concept boards to retail planograms.”
+                    </p>
+
+                    <!-- Quick Highlights Strip -->
+                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-3 pb-2 border-y border-hairline">
+                        <div>
+                            <span class="font-serif text-2xl sm:text-3xl font-semibold text-charcoal block">7.5+ Yrs</span>
+                            <span class="text-[11px] uppercase tracking-wider text-stone">Menswear Leadership</span>
+                        </div>
+                        <div>
+                            <span class="font-serif text-2xl sm:text-3xl font-semibold text-charcoal block">Lifestyle</span>
+                            <span class="text-[11px] uppercase tracking-wider text-stone">Fame Forever (Asst. Mgr)</span>
+                        </div>
+                        <div>
+                            <span class="font-serif text-2xl sm:text-3xl font-semibold text-charcoal block">Myntra</span>
+                            <span class="text-[11px] uppercase tracking-wider text-stone">Mast &amp; Harbour</span>
+                        </div>
+                        <div>
+                            <span class="font-serif text-2xl sm:text-3xl font-semibold text-charcoal block">09 Books</span>
+                            <span class="text-[11px] uppercase tracking-wider text-stone">In-Page Flipbooks</span>
+                        </div>
+                    </div>
+
+                    <!-- Primary CTAs -->
+                    <div class="flex flex-wrap items-center gap-4 pt-2">
+                        <a href="#collections" class="px-7 py-4 rounded-full bg-charcoal text-alabaster text-xs uppercase tracking-wide-caps font-medium hover:bg-camel transition-all shadow-sm flex items-center gap-3">
+                            <span>Explore In-Page Flipbooks (09)</span>
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+                            </svg>
+                        </a>
+                        <button onclick="openResumeModal()" class="px-7 py-4 rounded-full border border-charcoal text-charcoal text-xs uppercase tracking-wide-caps font-medium hover:bg-cotton transition-all">
+                            Download / View CV &amp; Contact
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Right Editorial Lookbook Plate (Bespoke Fashion Atelier Illustration + Swatch Card) -->
+                <div class="lg:col-span-5">
+                    <div class="relative bg-cotton rounded-2xl p-5 sm:p-7 border border-hairline shadow-sm">
+                        <!-- Top Plate Metadata -->
+                        <div class="flex items-center justify-between text-[10px] uppercase tracking-editorial text-stone mb-4">
+                            <span>Plate No. 01 &mdash; Atelier Profile</span>
+                            <span>BLR / KOL / BOM</span>
+                        </div>
+
+                        <!-- Editorial Fashion Sketch & Knitwear Texture Artwork (Pure Vector/CSS Craft) -->
+                        <div class="relative rounded-xl overflow-hidden bg-espresso aspect-[4/5] flex flex-col justify-between p-6 sm:p-8 text-alabaster border border-charcoal/10">
+                            <!-- Background Subtle Knit Rib Pattern -->
+                            <div class="absolute inset-0 opacity-15" style="background-image: repeating-linear-gradient(90deg, transparent, transparent 6px, rgba(250,248,245,0.4) 6px, rgba(250,248,245,0.4) 7px), repeating-linear-gradient(0deg, transparent, transparent 14px, rgba(184,125,75,0.35) 14px, rgba(184,125,75,0.35) 15px);"></div>
+
+                            <!-- Top Badge -->
+                            <div class="relative z-10 flex justify-between items-start">
+                                <span class="px-3 py-1 rounded-full border border-alabaster/30 text-[10px] uppercase tracking-editorial bg-espresso/60 backdrop-blur-sm">
+                                    Myntra Best Design Concept ’22
+                                </span>
+                                <span class="font-serif italic text-camel text-lg">AW / SS</span>
+                            </div>
+
+                            <!-- Center Bespoke Menswear Technical Croquis & Garment Flat SVG -->
+                            <div class="relative z-10 my-auto flex flex-col items-center justify-center py-4">
+                                <svg viewBox="0 0 260 280" class="w-48 sm:w-56 h-auto text-alabaster/90 drop-shadow" fill="none" stroke="currentColor">
+                                    <!-- Tailor Grid Crosshairs -->
+                                    <line x1="130" y1="10" x2="130" y2="270" stroke="#B87D4B" stroke-width="0.6" stroke-dasharray="3 3" opacity="0.7"/>
+                                    <line x1="20" y1="95" x2="240" y2="95" stroke="#B87D4B" stroke-width="0.6" stroke-dasharray="3 3" opacity="0.7"/>
+                                    <!-- Structured Menswear Knit Polo / Overshirt Silhouette -->
+                                    <path d="M92 42 L130 54 L168 42 L212 64 L234 138 L202 148 L188 96 L188 238 L72 238 L72 96 L58 148 L26 138 L48 64 Z" stroke-width="1.4" fill="rgba(250,248,245,0.04)"/>
+                                    <!-- Ribbed Collar & Placket Detail -->
+                                    <path d="M92 42 C104 62, 156 62, 168 42" stroke-width="1.3"/>
+                                    <path d="M98 46 L116 74 L130 60 L144 74 L162 46" stroke-width="1.1" stroke="#B87D4B"/>
+                                    <rect x="125" y="60" width="10" height="58" stroke-width="1" stroke="#B87D4B"/>
+                                    <circle cx="130" cy="76" r="1.5" fill="#B87D4B"/>
+                                    <circle cx="130" cy="94" r="1.5" fill="#B87D4B"/>
+                                    <circle cx="130" cy="110" r="1.5" fill="#B87D4B"/>
+                                    <!-- Raglan / Armhole Stitch Lines -->
+                                    <path d="M72 96 C82 76, 88 58, 92 42" stroke-width="0.9" stroke-dasharray="2 2"/>
+                                    <path d="M188 96 C178 76, 172 58, 168 42" stroke-width="0.9" stroke-dasharray="2 2"/>
+                                    <!-- Ribbed Hem & Cuffs -->
+                                    <line x1="72" y1="224" x2="188" y2="224" stroke-width="1.1" stroke="#B87D4B"/>
+                                    <line x1="29" y1="128" x2="60" y2="138" stroke-width="1.1" stroke="#B87D4B"/>
+                                    <line x1="231" y1="128" x2="200" y2="138" stroke-width="1.1" stroke="#B87D4B"/>
+                                    <!-- Spec Callout Annotations -->
+                                    <text x="194" y="54" fill="#B87D4B" font-size="7" font-family="Plus Jakarta Sans" letter-spacing="1.5">280 GSM INTERLOCK</text>
+                                    <text x="16" y="218" fill="#FAF8F5" opacity="0.7" font-size="7" font-family="Plus Jakarta Sans" letter-spacing="1.5">2X2 RIB HEM</text>
+                                </svg>
+                            </div>
+
+                            <!-- Bottom Caption -->
+                            <div class="relative z-10 border-t border-alabaster/20 pt-4 flex items-end justify-between gap-4">
+                                <div>
+                                    <p class="font-serif italic text-xl text-alabaster">From Yarn Spec to Flagship Floor</p>
+                                    <p class="text-[11px] text-alabaster/70 mt-0.5">E-Commerce Hero Drops &bull; National Retail Chains</p>
+                                </div>
+                                <span class="text-[10px] uppercase tracking-editorial text-camel">Spec 01</span>
+                            </div>
+                        </div>
+
+                        <!-- Tactile Fabric Swatch Strip -->
+                        <div class="mt-4 pt-3 stitch-line flex items-center justify-between gap-2">
+                            <span class="text-[10px] uppercase tracking-editorial text-stone">Signature Palette &amp; Weaves:</span>
+                            <div class="flex items-center gap-2">
+                                <span title="Raw Alabaster Cotton" class="w-5 h-5 rounded-full bg-alabaster border border-charcoal/20"></span>
+                                <span title="Warm Camel Terry" class="w-5 h-5 rounded-full bg-camel"></span>
+                                <span title="Deep Espresso Pique" class="w-5 h-5 rounded-full bg-espresso"></span>
+                                <span title="Charcoal Interlock" class="w-5 h-5 rounded-full bg-charcoal"></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 2: BEHANCE-INSPIRED CURATED COLLECTIONS & IN-PAGE FLIPBOOKS
+    ====================================================================== -->
+    <section id="collections" class="py-20 lg:py-28 border-b border-hairline">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
+            <!-- Section Header -->
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-8 mb-12 reveal">
+                <div>
+                    <span class="text-xs uppercase tracking-editorial text-camel font-medium block mb-3">01 / Interactive Lookbook &amp; Digital Flipbook Salon</span>
+                    <h2 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-medium text-charcoal leading-tight">
+                        Selected Lookbooks &amp; <span class="italic font-normal">Digital Flipbooks</span>
+                    </h2>
+                </div>
+                <p class="text-sm sm:text-base text-stone max-w-md leading-relaxed">
+                    Click any cover plate or <span class="text-charcoal font-medium">Read Flipbook On-Site</span> button to flip through every collection, retail linesheet, and PDF directly inside the embedded Atelier Reader—no external redirects required.
+                </p>
+            </div>
+
+            <!-- Editorial Filter Tabs -->
+            <div class="flex flex-wrap items-center gap-2.5 pb-10 mb-12 border-b border-hairline reveal" role="tablist" aria-label="Portfolio Categories">
+                <button onclick="filterCollections('all', this)" class="filter-btn active px-5 py-2.5 rounded-full text-xs uppercase tracking-wide-caps font-medium bg-charcoal text-alabaster transition-all">
+                    All Lookbooks (09)
+                </button>
+                <button onclick="filterCollections('interactive', this)" class="filter-btn px-5 py-2.5 rounded-full text-xs uppercase tracking-wide-caps font-medium bg-cotton text-charcoal hover:bg-hairline transition-all">
+                    Interactive Flipbooks (05)
+                </button>
+                <button onclick="filterCollections('linesheets', this)" class="filter-btn px-5 py-2.5 rounded-full text-xs uppercase tracking-wide-caps font-medium bg-cotton text-charcoal hover:bg-hairline transition-all">
+                    Retail Linesheets &amp; Graphics (02)
+                </button>
+                <button onclick="filterCollections('academic', this)" class="filter-btn px-5 py-2.5 rounded-full text-xs uppercase tracking-wide-caps font-medium bg-cotton text-charcoal hover:bg-hairline transition-all">
+                    Academic &amp; Export House (02)
+                </button>
+            </div>
+
+            <!-- BEHANCE-STYLE LOOKBOOK & FLIPBOOK GRID -->
+            <div id="collections-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8 lg:gap-10">
+
+                <!-- 01 (FEATURED FULL-WIDTH HERO CARD): FORCA STREETWEAR CAPSULE & AI DRAPES VS REAL GARMENTS -->
+                <article data-categories="interactive" class="lookbook-card lg:col-span-12 group bg-white rounded-2xl border border-hairline overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300 reveal">
+                    <div class="grid grid-cols-1 lg:grid-cols-12">
+                        <!-- Clickable Behance-Style Cover Plate -->
+                        <div onclick="openFlipbookReader('forca-streetwear')" role="button" tabindex="0" onkeydown="if(event.key==='Enter')openFlipbookReader('forca-streetwear')" aria-label="Read Forca Streetwear Capsule & AI Drapes vs. Real Garments Flipbook" class="lg:col-span-7 relative min-h-[320px] sm:min-h-[390px] bg-espresso overflow-hidden p-7 sm:p-10 flex flex-col justify-between text-alabaster cursor-pointer">
+                            <div class="lookbook-visual absolute inset-0 bg-gradient-to-br from-[#141414] via-[#26201B] to-[#3A281C]"></div>
+                            <div class="absolute inset-0 opacity-20" style="background-image: radial-gradient(#B87D4B 1px, transparent 1px); background-size: 16px 16px;"></div>
+
+                            <div class="relative z-10 flex flex-wrap items-center justify-between gap-2">
+                                <span class="px-3.5 py-1 rounded-full bg-camel text-white text-[10px] uppercase tracking-editorial font-semibold">
+                                    Flipbook 01 / 09 &bull; Featured Hero Lookbook
+                                </span>
+                                <span class="px-3 py-1 rounded-full bg-white/10 backdrop-blur-sm text-[10px] uppercase tracking-wider text-alabaster/90">
+                                    Streetwear Capsule &amp; AI Draping
+                                </span>
+                            </div>
+
+                            <!-- Split Graphic: AI Drape vs Real Garment Flat -->
+                            <div class="relative z-10 my-auto py-6 grid grid-cols-2 gap-4 items-center max-w-lg mx-auto w-full">
+                                <div class="border border-camel/40 rounded-xl p-4 bg-white/5 text-center">
+                                    <svg viewBox="0 0 120 120" class="w-20 h-20 mx-auto text-camel" fill="none" stroke="currentColor">
+                                        <path d="M36 22 L60 30 L84 22 L106 38 L114 74 L96 80 L90 52 L90 106 L30 106 L30 52 L24 80 L6 74 L14 38 Z" stroke-width="1.3" fill="rgba(184,125,75,0.12)"/>
+                                        <path d="M42 48 C52 56, 68 56, 78 48" stroke-width="1" stroke-dasharray="2 2"/>
+                                        <circle cx="60" cy="68" r="10" stroke-width="1" stroke="#FAF8F5"/>
+                                    </svg>
+                                    <span class="text-[10px] uppercase tracking-editorial text-camel block mt-2">01. AI Model Drape</span>
+                                </div>
+                                <div class="border border-alabaster/25 rounded-xl p-4 bg-white/5 text-center">
+                                    <svg viewBox="0 0 120 120" class="w-20 h-20 mx-auto text-alabaster" fill="none" stroke="currentColor">
+                                        <path d="M36 22 L60 30 L84 22 L106 38 L114 74 L96 80 L90 52 L90 106 L30 106 L30 52 L24 80 L6 74 L14 38 Z" stroke-width="1.3"/>
+                                        <line x1="30" y1="98" x2="90" y2="98" stroke-width="1.2" stroke="#B87D4B"/>
+                                        <path d="M46 25 C52 34, 68 34, 74 25" stroke-width="1.2"/>
+                                        <rect x="46" y="54" width="28" height="22" stroke-width="1" stroke="#B87D4B"/>
+                                    </svg>
+                                    <span class="text-[10px] uppercase tracking-editorial text-alabaster/80 block mt-2">02. Real Production Piece</span>
+                                </div>
+                            </div>
+
+                            <div class="relative z-10 flex items-center justify-between pt-4 border-t border-white/15 text-xs">
+                                <span class="text-alabaster/75">Interactive Page-Turning Lookbook &bull; Embedded Viewer</span>
+                                <span class="font-medium text-camel group-hover:translate-x-1 transition-transform inline-flex items-center gap-1.5">
+                                    Read Flipbook On-Site <span>&rarr;</span>
+                                </span>
+                            </div>
+                        </div>
+
+                        <!-- Right Editorial Heading, Subheading & Retail Impact -->
+                        <div class="lg:col-span-5 p-7 sm:p-10 flex flex-col justify-between space-y-6">
+                            <div class="space-y-4">
+                                <div class="flex items-center justify-between text-[11px] uppercase tracking-editorial text-stone">
+                                    <span>Book 01 / 09</span>
+                                    <span>Streetwear &amp; AI Draping</span>
+                                </div>
+
+                                <h3 class="font-serif text-3xl sm:text-4xl font-medium text-charcoal leading-tight">
+                                    <button onclick="openFlipbookReader('forca-streetwear')" class="text-left hover:text-camel transition-colors">
+                                        Forca Streetwear Capsule &amp; AI Drapes vs. Real Garments
+                                    </button>
+                                </h3>
+
+                                <p class="text-sm sm:text-base font-medium text-espresso/90 leading-relaxed">
+                                    End-to-end streetwear range architecture comparing hyper-realistic AI-draped model simulations against physical production samples.
+                                </p>
+
+                                <p class="text-sm text-stone leading-relaxed">
+                                    Demonstrates how generative AI visualization accelerates retail buyer approvals, validates oversized jersey proportions and print scale, and reduces physical sampling waste prior to bulk store rollout.
+                                </p>
+                            </div>
+
+                            <div class="pt-4 border-t border-hairline flex flex-wrap items-center gap-3">
+                                <button onclick="openFlipbookReader('forca-streetwear')" class="px-6 py-3.5 rounded-full bg-charcoal text-alabaster text-xs uppercase tracking-wide-caps font-medium hover:bg-camel transition-colors inline-flex items-center gap-2">
+                                    <span>Read Flipbook On-Site</span>
+                                    <span>&rarr;</span>
+                                </button>
+                                <button onclick="openFlipbookReader('forca-streetwear', 'brief')" class="px-5 py-3.5 rounded-full border border-hairline text-charcoal text-xs uppercase tracking-wide-caps font-medium hover:bg-cotton transition-colors">
+                                    Retail Brief
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 08: VINCENT VAN GOGH: AN INSPIRATION — FROM ART TO GARMENTS -->
+                <article data-categories="academic" class="lookbook-card lg:col-span-6 group bg-white rounded-2xl border border-hairline overflow-hidden flex flex-col justify-between shadow-sm hover:shadow-lg transition-all duration-300 reveal">
+                    <div>
+                        <div onclick="openFlipbookReader('nift-college')" role="button" tabindex="0" onkeydown="if(event.key==='Enter')openFlipbookReader('nift-college')" aria-label="Read Vincent van Gogh: An Inspiration — From Art to Garments Flipbook" class="relative aspect-[16/10] bg-[#1F3A60] overflow-hidden p-6 sm:p-8 flex flex-col justify-between text-alabaster cursor-pointer">
+                            <div class="lookbook-visual absolute inset-0 bg-gradient-to-br from-[#1F3A60] via-[#182B47] to-[#2B2418]"></div>
+                            <!-- Subtle Swirling Post-Impressionist Impasto Brushstroke Motifs -->
+                            <svg viewBox="0 0 400 220" class="absolute inset-0 w-full h-full opacity-25 pointer-events-none" fill="none" preserveAspectRatio="xMidYMid slice">
+                                <path d="M-20 140 C60 90, 120 175, 200 120 C275 68, 330 145, 420 95" stroke="#D99B26" stroke-width="6" stroke-linecap="round" stroke-dasharray="18 10"/>
+                                <path d="M-10 162 C70 112, 130 192, 210 138 C285 88, 340 162, 430 112" stroke="#FAF8F5" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="12 14"/>
+                                <circle cx="325" cy="58" r="24" stroke="#D99B26" stroke-width="3" stroke-dasharray="8 6"/>
+                                <circle cx="325" cy="58" r="13" stroke="#D99B26" stroke-width="2" stroke-dasharray="5 5"/>
+                            </svg>
+                            <div class="relative z-10 flex items-center justify-between gap-2">
+                                <span class="px-3 py-1 rounded-full bg-[#D99B26] text-[#141414] text-[10px] uppercase tracking-editorial font-semibold">
+                                    Book 08 / 09 &bull; College Project
+                                </span>
+                                <span class="text-[10px] uppercase tracking-wider text-alabaster/80">NIFT Kolkata &bull; Academic Craft</span>
+                            </div>
+                            <div class="relative z-10 my-auto py-3">
+                                <p class="font-serif italic text-2xl sm:text-3xl text-alabaster leading-snug">Vincent van Gogh: An Inspiration &mdash; From Art to Garments</p>
+                                <p class="text-xs uppercase tracking-wide-caps text-[#D99B26] mt-1.5">Sunflower Ochre &bull; Cobalt Impasto &bull; Art-to-Garment Translation</p>
+                            </div>
+                            <div class="relative z-10 flex items-center justify-between text-xs pt-3 border-t border-white/15">
+                                <span class="text-alabaster/80">NIFT Kolkata College Design Project</span>
+                                <span class="text-[#D99B26] font-medium group-hover:translate-x-1 transition-transform">Read Flipbook On-Site &rarr;</span>
+                            </div>
+                        </div>
+
+                        <div class="p-6 sm:p-8 space-y-3.5">
+                            <span class="text-[11px] uppercase tracking-editorial text-[#D99B26] font-semibold block">
+                                NIFT Kolkata College Design Project &bull; Academic Craft
+                            </span>
+                            <h3 class="font-serif text-2xl sm:text-3xl font-medium text-charcoal leading-snug">
+                                <button onclick="openFlipbookReader('nift-college')" class="text-left hover:text-camel transition-colors">
+                                    Vincent van Gogh: An Inspiration — From Art to Garments
+                                </button>
+                            </h3>
+                            <p class="text-sm text-charcoal/80 leading-relaxed">
+                                NIFT Kolkata college design project translating Post-Impressionist brushwork, impasto texture, and chromatic emotion—from sunflower ochre and cobalt blue color blocking to tactile textile surface manipulation and wearable garment silhouettes.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="px-6 sm:px-8 pb-7 pt-2 flex flex-wrap items-center gap-3">
+                        <button onclick="openFlipbookReader('nift-college')" class="px-5 py-3 rounded-full bg-charcoal text-alabaster text-xs uppercase tracking-wide-caps font-medium hover:bg-camel transition-colors inline-flex items-center gap-2">
+                            <span>Read Flipbook On-Site</span>
+                            <span>&rarr;</span>
+                        </button>
+                        <button onclick="openFlipbookReader('nift-college', 'brief')" class="px-4 py-3 rounded-full border border-hairline text-charcoal text-xs uppercase tracking-wide-caps font-medium hover:bg-cotton transition-colors">
+                            Design Brief
+                        </button>
+                    </div>
+                </article>
+
+                <!-- 09: EXPORT HOUSE INDUSTRY INTERNSHIP — TEXPORT SYNDICATE, MUMBAI -->
+                <article data-categories="academic" class="lookbook-card lg:col-span-6 group bg-white rounded-2xl border border-hairline overflow-hidden flex flex-col justify-between shadow-sm hover:shadow-lg transition-all duration-300 reveal">
+                    <div>
+                        <div onclick="openFlipbookReader('texport-internship')" role="button" tabindex="0" onkeydown="if(event.key==='Enter')openFlipbookReader('texport-internship')" aria-label="Read Texport Syndicate Internship Deck" class="relative aspect-[16/10] bg-[#1E242B] overflow-hidden p-6 sm:p-8 flex flex-col justify-between text-alabaster cursor-pointer">
+                            <div class="lookbook-visual absolute inset-0 bg-gradient-to-bl from-[#2B333B] via-[#1E242B] to-[#141414]"></div>
+                            <div class="relative z-10 flex items-center justify-between gap-2">
+                                <span class="px-3 py-1 rounded-full bg-white/10 backdrop-blur-sm text-camel text-[10px] uppercase tracking-editorial font-semibold">
+                                    Book 09 / 09 &bull; Export House Immersion
+                                </span>
+                                <span class="text-[10px] uppercase tracking-wider text-alabaster/70">Mumbai</span>
+                            </div>
+                            <div class="relative z-10 my-auto py-3">
+                                <p class="font-serif italic text-3xl text-alabaster">Texport Syndicate Pvt. Ltd.</p>
+                                <p class="text-xs uppercase tracking-wide-caps text-camel mt-1">Knitwear Sampling &bull; CAD Lab &bull; Laundry &amp; Export Compliance</p>
+                            </div>
+                            <div class="relative z-10 flex items-center justify-between text-xs pt-3 border-t border-white/15">
+                                <span class="text-alabaster/75">Factory Floor &amp; International Buyer Briefs</span>
+                                <span class="text-camel font-medium group-hover:translate-x-1 transition-transform">Read Deck On-Site &rarr;</span>
+                            </div>
+                        </div>
+
+                        <div class="p-6 sm:p-8 space-y-3.5">
+                            <span class="text-[11px] uppercase tracking-editorial text-stone font-semibold block">
+                                Apparel Manufacturing &amp; Sampling Floor &bull; Mumbai
+                            </span>
+                            <h3 class="font-serif text-2xl sm:text-3xl font-medium text-charcoal leading-snug">
+                                <button onclick="openFlipbookReader('texport-internship')" class="text-left hover:text-camel transition-colors">
+                                    Export House Industry Internship — Texport Syndicate, Mumbai
+                                </button>
+                            </h3>
+                            <p class="text-sm text-charcoal/80 leading-relaxed">
+                                End-to-end apparel manufacturing exposure across knitwear sampling, CAD lab, pattern making, embroidery, laundry finishes, and bulk export compliance.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="px-6 sm:px-8 pb-7 pt-2 flex flex-wrap items-center gap-3">
+                        <button onclick="openFlipbookReader('texport-internship')" class="px-5 py-3 rounded-full bg-charcoal text-alabaster text-xs uppercase tracking-wide-caps font-medium hover:bg-camel transition-colors inline-flex items-center gap-2">
+                            <span>Read Deck On-Site</span>
+                            <span>&rarr;</span>
+                        </button>
+                        <button onclick="openFlipbookReader('texport-internship', 'brief')" class="px-4 py-3 rounded-full border border-hairline text-charcoal text-xs uppercase tracking-wide-caps font-medium hover:bg-cotton transition-colors">
+                            Retail Brief
+                        </button>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 3: CAREER TRAJECTORY & LEADERSHIP EXPERIENCE (TIMELINE)
+    ====================================================================== -->
+    <section id="experience" class="py-20 lg:py-28 bg-cotton/60 border-b border-hairline">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+                <!-- Sticky Left Editorial Column -->
+                <div class="lg:col-span-4 lg:sticky lg:top-28 self-start space-y-5 reveal">
+                    <span class="text-xs uppercase tracking-editorial text-camel font-medium block">02 / Leadership Chronology</span>
+                    <h2 class="font-serif text-4xl sm:text-5xl font-medium text-charcoal leading-tight">
+                        Career <span class="italic font-normal">Trajectory</span>
+                    </h2>
+                    <p class="text-sm text-stone leading-relaxed">
+                        Over seven and a half years of progressive responsibility across India’s premier retail houses and digital fashion marketplaces—evolving from hands-on knitwear merchandising and senior design to leading full menswear categories.
+                    </p>
+                    <div class="pt-4 stitch-line">
+                        <p class="text-xs uppercase tracking-wide-caps text-charcoal font-medium">Core Category Focus</p>
+                        <p class="text-sm text-stone mt-1">Menswear Knitwear &bull; Polos &bull; Graphic Tees &bull; Sweatshirts &amp; Fleece &bull; Athleisure Capsules</p>
+                    </div>
+                </div>
+
+                <!-- Right Editorial Timeline -->
+                <div class="lg:col-span-8 space-y-6">
+                    <!-- Role 1 -->
+                    <div class="bg-alabaster rounded-2xl p-6 sm:p-8 border border-hairline hover:border-camel/60 transition-colors reveal">
+                        <div class="flex flex-wrap items-start justify-between gap-2 pb-4 border-b border-hairline">
+                            <div>
+                                <span class="text-[11px] uppercase tracking-editorial text-camel font-semibold">July 2023 &ndash; Present &bull; Bangalore</span>
+                                <h3 class="font-serif text-2xl sm:text-3xl font-medium text-charcoal mt-1">Assistant Manager (Knitwear)</h3>
+                                <p class="text-sm font-medium text-espresso mt-0.5">Lifestyle Pvt. Ltd. &mdash; Brand: <span class="text-camel">Fame Forever</span></p>
+                            </div>
+                            <span class="px-3 py-1 rounded-full bg-espresso text-alabaster text-[10px] uppercase tracking-wider">Current Leadership</span>
+                        </div>
+                        <ul class="mt-4 space-y-2.5 text-sm text-charcoal/80 leading-relaxed">
+                            <li class="flex items-start gap-2.5">
+                                <span class="text-camel mt-1">&bull;</span>
+                                <span>Spearheading menswear knitwear design direction, seasonal range architecture, and fabric development across pan-India offline retail stores and omni-channel storefronts.</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <span class="text-camel mt-1">&bull;</span>
+                                <span>Partnering with domestic and international mills/vendors to engineer interlock, French terry, waffle, pique, and fleece programs aligned with target margins.</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <span class="text-camel mt-1">&bull;</span>
+                                <span>Directing fittings, catalogue shoot styling, and store visual merchandising planograms to maximize floor sell-through.</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Role 2 -->
+                    <div class="bg-alabaster rounded-2xl p-6 sm:p-8 border border-hairline hover:border-camel/60 transition-colors reveal">
+                        <div class="flex flex-wrap items-start justify-between gap-2 pb-4 border-b border-hairline">
+                            <div>
+                                <span class="text-[11px] uppercase tracking-editorial text-camel font-semibold">March 2022 &ndash; June 2023 &bull; Bangalore</span>
+                                <h3 class="font-serif text-2xl sm:text-3xl font-medium text-charcoal mt-1">Assistant Manager (Knitwear)</h3>
+                                <p class="text-sm font-medium text-espresso mt-0.5">Myntra Jabong &mdash; Brand: <span class="text-camel">Mast &amp; Harbour</span></p>
+                            </div>
+                            <span class="px-3 py-1 rounded-full bg-cotton border border-camel/40 text-camel text-[10px] uppercase tracking-wider font-medium">Awarded 2022</span>
+                        </div>
+                        <ul class="mt-4 space-y-2.5 text-sm text-charcoal/80 leading-relaxed">
+                            <li class="flex items-start gap-2.5">
+                                <span class="text-camel mt-1">&bull;</span>
+                                <span>Led high-volume e-commerce knitwear collections and graphic capsule drops for Mast &amp; Harbour, translating trend insights into digital best-sellers.</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <span class="text-camel mt-1">&bull;</span>
+                                <span>Awarded <strong>Myntra Best Design Concept Award (2022)</strong> for conceptual originality and strong commercial adoption.</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Role 3 -->
+                    <div class="bg-alabaster rounded-2xl p-6 sm:p-8 border border-hairline hover:border-camel/60 transition-colors reveal">
+                        <div class="flex flex-wrap items-start justify-between gap-2 pb-4 border-b border-hairline">
+                            <div>
+                                <span class="text-[11px] uppercase tracking-editorial text-stone font-semibold">December 2020 &ndash; February 2022 &bull; Bangalore</span>
+                                <h3 class="font-serif text-2xl sm:text-3xl font-medium text-charcoal mt-1">Senior Designer (Knitwear)</h3>
+                                <p class="text-sm font-medium text-espresso mt-0.5">Myntra Jabong &mdash; Brand: <span class="text-camel">Mast &amp; Harbour</span></p>
+                            </div>
+                        </div>
+                        <ul class="mt-4 space-y-2.5 text-sm text-charcoal/80 leading-relaxed">
+                            <li class="flex items-start gap-2.5">
+                                <span class="text-camel mt-1">&bull;</span>
+                                <span>Conceptualized mood boards, color palettes, technical flats, and seasonal knitwear silhouettes tailored for digital-first menswear consumers.</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <span class="text-camel mt-1">&bull;</span>
+                                <span>Executed studio styling for lookbook shoots and collaborated with social media marketing teams on launch narratives.</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Role 4 -->
+                    <div class="bg-alabaster rounded-2xl p-6 sm:p-8 border border-hairline hover:border-camel/60 transition-colors reveal">
+                        <div class="flex flex-wrap items-start justify-between gap-2 pb-4 border-b border-hairline">
+                            <div>
+                                <span class="text-[11px] uppercase tracking-editorial text-stone font-semibold">June 2019 &ndash; November 2020 &bull; Kolkata</span>
+                                <h3 class="font-serif text-2xl sm:text-3xl font-medium text-charcoal mt-1">Merchandiser (Knitwear) &amp; Designer</h3>
+                                <p class="text-sm font-medium text-espresso mt-0.5">Logotech Clothing Pvt. Ltd. &mdash; Brand: <span class="text-camel">Change</span></p>
+                            </div>
+                        </div>
+                        <p class="mt-4 text-sm text-charcoal/80 leading-relaxed">
+                            Bridged design ideation with garment manufacturing execution—managing vendor sourcing, yarn/fabric costing, sample tracking, quality benchmarks, and seasonal menswear collections for Brand Change.
+                        </p>
+                    </div>
+
+                    <!-- Role 5 -->
+                    <div class="bg-alabaster rounded-2xl p-6 sm:p-8 border border-hairline reveal">
+                        <div class="flex flex-wrap items-center justify-between gap-2">
+                            <div>
+                                <span class="text-[11px] uppercase tracking-editorial text-stone font-semibold">June 2018 &ndash; July 2018 &bull; Mumbai</span>
+                                <h3 class="font-serif text-xl sm:text-2xl font-medium text-charcoal mt-1">Design Intern &mdash; Texport Syndicate Pvt. Ltd.</h3>
+                            </div>
+                            <span class="text-xs text-stone">Export House Apprenticeship</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 4: ATELIER CAPABILITIES & CRAFT MATRIX (FASHION DISCIPLINES)
+    ====================================================================== -->
+    <section id="atelier-craft" class="py-20 lg:py-28 border-b border-hairline">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
+            <div class="max-w-3xl mb-14 reveal">
+                <span class="text-xs uppercase tracking-editorial text-camel font-medium block mb-3">03 / Atelier Capabilities</span>
+                <h2 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-medium text-charcoal leading-tight">
+                    Fashion Craft &amp; <span class="italic font-normal">Commercial Matrix</span>
+                </h2>
+                <p class="text-sm sm:text-base text-stone mt-4 leading-relaxed">
+                    A holistic design leadership toolkit rooted in textile construction, garment engineering, retail merchandising, and modern visual storytelling.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <!-- Pillar I: Garment & Knitwear Craft -->
+                <div class="bg-white rounded-2xl p-7 sm:p-9 border border-hairline flex flex-col justify-between reveal">
+                    <div>
+                        <div class="flex items-center justify-between pb-5 mb-6 border-b border-hairline">
+                            <span class="font-serif italic text-3xl text-camel">I.</span>
+                            <span class="text-[10px] uppercase tracking-editorial text-stone">Tactile Foundation</span>
+                        </div>
+                        <h3 class="font-serif text-2xl sm:text-3xl font-medium text-charcoal mb-3">
+                            Garment &amp; Knitwear Craft
+                        </h3>
+                        <p class="text-xs text-stone leading-relaxed mb-6">
+                            Deep technical mastery over knit structures, surface treatments, silhouette balance, and production-ready specifications.
+                        </p>
+                        <ul class="space-y-3 text-sm text-charcoal/85">
+                            <li class="flex items-center justify-between py-2 border-b border-hairline/60">
+                                <span>Garment Construction &amp; Knit Specs</span>
+                                <span class="text-[11px] text-camel uppercase tracking-wider">Core</span>
+                            </li>
+                            <li class="flex items-center justify-between py-2 border-b border-hairline/60">
+                                <span>Draping &amp; Mock-Up Prototyping</span>
+                                <span class="text-[11px] text-camel uppercase tracking-wider">Core</span>
+                            </li>
+                            <li class="flex items-center justify-between py-2 border-b border-hairline/60">
+                                <span>Technical Sketches &amp; Tech Packs</span>
+                                <span class="text-[11px] text-camel uppercase tracking-wider">Core</span>
+                            </li>
+                            <li class="flex items-center justify-between py-2 border-b border-hairline/60">
+                                <span>Live Model Fittings &amp; Grading</span>
+                                <span class="text-[11px] text-camel uppercase tracking-wider">Core</span>
+                            </li>
+                            <li class="flex items-center justify-between py-2 border-b border-hairline/60">
+                                <span>Fabric, Trim &amp; Design Boards</span>
+                                <span class="text-[11px] text-camel uppercase tracking-wider">Core</span>
+                            </li>
+                            <li class="flex items-center justify-between py-2">
+                                <span>Print &amp; Surface Development</span>
+                                <span class="text-[11px] text-camel uppercase tracking-wider">Core</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Pillar II: Design Direction & Commercial Strategy -->
+                <div class="bg-espresso text-alabaster rounded-2xl p-7 sm:p-9 border border-charcoal flex flex-col justify-between reveal">
+                    <div>
+                        <div class="flex items-center justify-between pb-5 mb-6 border-b border-white/15">
+                            <span class="font-serif italic text-3xl text-camel">II.</span>
+                            <span class="text-[10px] uppercase tracking-editorial text-alabaster/60">Leadership &amp; Retail</span>
+                        </div>
+                        <h3 class="font-serif text-2xl sm:text-3xl font-medium text-alabaster mb-3">
+                            Design Direction &amp; Commercial Strategy
+                        </h3>
+                        <p class="text-xs text-alabaster/70 leading-relaxed mb-6">
+                            Translating macro runway intelligence into profitable, cohesive retail assortments across offline flagships and e-commerce.
+                        </p>
+                        <ul class="space-y-3 text-sm text-alabaster/90">
+                            <li class="flex items-center justify-between py-2 border-b border-white/10">
+                                <span>Global Trend Forecasting</span>
+                                <span class="text-[11px] text-camel uppercase tracking-wider">Strategy</span>
+                            </li>
+                            <li class="flex items-center justify-between py-2 border-b border-white/10">
+                                <span>Seasonal Range Architecture</span>
+                                <span class="text-[11px] text-camel uppercase tracking-wider">Strategy</span>
+                            </li>
+                            <li class="flex items-center justify-between py-2 border-b border-white/10">
+                                <span>Knitwear Merchandising &amp; Costing</span>
+                                <span class="text-[11px] text-camel uppercase tracking-wider">Strategy</span>
+                            </li>
+                            <li class="flex items-center justify-between py-2 border-b border-white/10">
+                                <span>Supplier &amp; Mill Networking</span>
+                                <span class="text-[11px] text-camel uppercase tracking-wider">Strategy</span>
+                            </li>
+                            <li class="flex items-center justify-between py-2 border-b border-white/10">
+                                <span>Planograms &amp; Visual Merchandising</span>
+                                <span class="text-[11px] text-camel uppercase tracking-wider">Retail</span>
+                            </li>
+                            <li class="flex items-center justify-between py-2">
+                                <span>Catalogue Shoot Styling &amp; Direction</span>
+                                <span class="text-[11px] text-camel uppercase tracking-wider">Editorial</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Pillar III: Digital Atelier & AI Fashion Tools -->
+                <div class="bg-white rounded-2xl p-7 sm:p-9 border border-hairline flex flex-col justify-between reveal">
+                    <div>
+                        <div class="flex items-center justify-between pb-5 mb-6 border-b border-hairline">
+                            <span class="font-serif italic text-3xl text-camel">III.</span>
+                            <span class="text-[10px] uppercase tracking-editorial text-stone">Modern Atelier</span>
+                        </div>
+                        <h3 class="font-serif text-2xl sm:text-3xl font-medium text-charcoal mb-3">
+                            Digital Atelier &amp; AI Fashion Tools
+                        </h3>
+                        <p class="text-xs text-stone leading-relaxed mb-6">
+                            Industry-standard CAD illustration paired with next-generation AI garment visualization and runway storytelling.
+                        </p>
+                        <ul class="space-y-3 text-sm text-charcoal/85">
+                            <li class="flex items-center justify-between py-2 border-b border-hairline/60">
+                                <span>Adobe Illustrator &amp; CorelDRAW</span>
+                                <span class="text-[11px] text-stone uppercase tracking-wider">Flats &amp; Prints</span>
+                            </li>
+                            <li class="flex items-center justify-between py-2 border-b border-hairline/60">
+                                <span>Adobe Photoshop &amp; InDesign</span>
+                                <span class="text-[11px] text-stone uppercase tracking-wider">Lookbooks</span>
+                            </li>
+                            <li class="flex items-center justify-between py-2 border-b border-hairline/60">
+                                <span>Midjourney (Graphic &amp; Drape Realism)</span>
+                                <span class="text-[11px] text-camel uppercase tracking-wider">AI Couture</span>
+                            </li>
+                            <li class="flex items-center justify-between py-2 border-b border-hairline/60">
+                                <span>AI-Crafted Runway Video Direction</span>
+                                <span class="text-[11px] text-camel uppercase tracking-wider">AI Film</span>
+                            </li>
+                            <li class="flex items-center justify-between py-2 border-b border-hairline/60">
+                                <span>ChatGPT &amp; Claude (Concept Narratives)</span>
+                                <span class="text-[11px] text-stone uppercase tracking-wider">Ideation</span>
+                            </li>
+                            <li class="flex items-center justify-between py-2">
+                                <span>Microsoft Excel (Range &amp; OTB Planning)</span>
+                                <span class="text-[11px] text-stone uppercase tracking-wider">Analytics</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 5: RECOGNITION & ACADEMIC CREDENTIALS
+    ====================================================================== -->
+    <section id="recognition" class="py-20 lg:py-28 bg-cotton/50 border-b border-hairline">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+                <!-- Honors & Recognition -->
+                <div class="lg:col-span-6 space-y-6 reveal">
+                    <span class="text-xs uppercase tracking-editorial text-camel font-medium block">04 / Distinctions</span>
+                    <h2 class="font-serif text-4xl sm:text-5xl font-medium text-charcoal leading-tight">
+                        Honors &amp; <span class="italic font-normal">Runway Leadership</span>
+                    </h2>
+
+                    <!-- Award Feature Card -->
+                    <div class="bg-white rounded-2xl p-7 sm:p-8 border border-camel/40 shadow-sm relative overflow-hidden">
+                        <div class="flex items-start justify-between gap-4">
+                            <div>
+                                <span class="inline-block px-3 py-1 rounded-full bg-camel/15 text-terracotta text-[10px] uppercase tracking-editorial font-semibold mb-3">
+                                    National Industry Honor &bull; 2022
+                                </span>
+                                <h3 class="font-serif text-2xl sm:text-3xl font-semibold text-charcoal">
+                                    MYNTRA &mdash; Best Design Concept Award
+                                </h3>
+                                <p class="text-sm text-charcoal/75 mt-2 leading-relaxed">
+                                    Recognized at Myntra Jabong for pioneering a standout menswear design concept for <em>Mast &amp; Harbour</em> that harmonized original surface storytelling with high commercial adoption.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Runway Event Direction Card -->
+                    <div class="bg-white rounded-2xl p-7 sm:p-8 border border-hairline">
+                        <span class="text-[10px] uppercase tracking-editorial text-stone block mb-2">Show Direction &amp; Curation</span>
+                        <h3 class="font-serif text-2xl font-medium text-charcoal">
+                            Runway Fashion Shows &amp; Design Event Curation
+                        </h3>
+                        <p class="text-sm text-charcoal/75 mt-2 leading-relaxed">
+                            Directed, styled, and organized collegiate runway showcases and fashion design festivals—overseeing garment lineup choreography, model fittings, lighting mood, and backstage production.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Education Pedigree -->
+                <div class="lg:col-span-6 space-y-6 reveal">
+                    <span class="text-xs uppercase tracking-editorial text-camel font-medium block">Academic Pedigree</span>
+                    <h2 class="font-serif text-4xl sm:text-5xl font-medium text-charcoal leading-tight">
+                        Education &amp; <span class="italic font-normal">Training</span>
+                    </h2>
+
+                    <!-- NIFT Card -->
+                    <div class="bg-white rounded-2xl p-7 sm:p-8 border border-hairline shadow-sm">
+                        <div class="flex flex-wrap items-center justify-between gap-2 text-xs uppercase tracking-wider text-camel font-medium mb-2">
+                            <span>2016 &ndash; 2019</span>
+                            <span>CGPA: 7.8 / 10</span>
+                        </div>
+                        <h3 class="font-serif text-2xl sm:text-3xl font-medium text-charcoal">
+                            National Institute of Fashion Technology (NIFT), Kolkata
+                        </h3>
+                        <p class="text-sm font-medium text-espresso mt-1">
+                            Bachelor of Fashion Design (B.F.Des)
+                        </p>
+                        <p class="text-sm text-charcoal/75 mt-3 leading-relaxed">
+                            Rigorous conservatory training in pattern making, draping, textile science, menswear tailoring, surface ornamentation, fashion illustration, and conceptual art-to-garment studio projects.
+                        </p>
+                    </div>
+
+                    <!-- Secondary Education Card -->
+                    <div class="bg-white rounded-2xl p-7 sm:p-8 border border-hairline">
+                        <div class="flex flex-wrap items-center justify-between gap-2 text-xs uppercase tracking-wider text-stone font-medium mb-2">
+                            <span>2014 &ndash; 2016</span>
+                            <span>Aggregate: 87%</span>
+                        </div>
+                        <h3 class="font-serif text-2xl font-medium text-charcoal">
+                            G.D. Birla Centre for Education, Kolkata
+                        </h3>
+                        <p class="text-sm text-stone mt-1">
+                            Higher Secondary / Intermediate (Class XII)
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 6: EXECUTIVE COVER NOTE & DIRECT CONTACT FOOTER
+    ====================================================================== -->
+    <footer id="contact" class="py-20 lg:py-28 bg-espresso text-alabaster">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 pb-16 border-b border-white/15">
+                <!-- Executive Design Manager Statement -->
+                <div class="lg:col-span-7 space-y-6 reveal">
+                    <span class="text-xs uppercase tracking-editorial text-camel font-medium block">05 / Executive Cover Note</span>
+                    <h2 class="font-serif text-4xl sm:text-5xl font-medium leading-tight text-alabaster">
+                        Ready to lead your next <span class="italic font-normal text-camel">menswear chapter.</span>
+                    </h2>
+
+                    <div class="space-y-4 text-sm sm:text-base text-alabaster/80 leading-relaxed font-light">
+                        <p>
+                            Over the past 7.5+ years across <strong>Lifestyle (Fame Forever)</strong>, <strong>Myntra (Mast &amp; Harbour)</strong>, and <strong>Logotech Clothing</strong>, my focus has remained singular: designing menswear that commands visual authority on the rack and delivers measurable commercial velocity on the balance sheet.
+                        </p>
+                        <p>
+                            Whether building cohesive knitwear assortments from raw yarn specs, mentoring design teams, partnering with mills, or pioneering AI-driven model drapes and runway films to bring collections to life faster—I bring both creative rigor and retail accountability from day one.
+                        </p>
+                    </div>
+
+                    <div class="pt-3">
+                        <p class="font-serif italic text-2xl text-camel">Riya Roy</p>
+                        <p class="text-xs uppercase tracking-wide-caps text-alabaster/60 mt-1">Senior Menswear Designer &amp; Assistant Design Manager</p>
+                    </div>
+                </div>
+
+                <!-- Direct Contact & External Links Placeholder Bar -->
+                <div class="lg:col-span-5 space-y-6 reveal">
+                    <div class="bg-white/5 rounded-2xl p-6 sm:p-8 border border-white/10 space-y-6">
+                        <h3 class="font-serif text-2xl text-alabaster">Direct Atelier Contact</h3>
+
+                        <div class="space-y-4 text-sm">
+                            <!-- Location -->
+                            <div class="flex items-start justify-between gap-4 pb-3 border-b border-white/10">
+                                <span class="text-alabaster/60 uppercase text-[11px] tracking-wider">Base</span>
+                                <span class="text-alabaster font-medium text-right">Bangalore, Karnataka, India</span>
+                            </div>
+
+                            <!-- Phone -->
+                            <div class="flex items-center justify-between gap-4 pb-3 border-b border-white/10">
+                                <span class="text-alabaster/60 uppercase text-[11px] tracking-wider">Direct Line</span>
+                                <a href="tel:+918622040254" class="text-alabaster font-medium hover:text-camel transition-colors">+91 86220 40254</a>
+                            </div>
+
+                            <!-- Email + One-Click Copy -->
+                            <div class="flex flex-wrap items-center justify-between gap-3 pb-3 border-b border-white/10">
+                                <span class="text-alabaster/60 uppercase text-[11px] tracking-wider">Email</span>
+                                <div class="flex items-center gap-2.5">
+                                    <a href="mailto:Rhea.roy7@gmail.com" class="text-alabaster font-medium hover:text-camel transition-colors">Rhea.roy7@gmail.com</a>
+                                    <button onclick="copyEmail()" id="copy-email-btn" class="px-3 py-1.5 rounded-full bg-camel text-white text-[10px] uppercase tracking-wider font-medium hover:bg-terracotta transition-colors">
+                                        Copy
+                                    </button>
+                        <!-- Direct In-Page Flipbook Quick Launch Bar -->
+                        <div class="pt-2 space-y-3">
+                            <span class="text-[10px] uppercase tracking-editorial text-camel block">Launch In-Page Lookbooks &amp; Flipbooks</span>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5" id="external-links-bar">
+                                <button onclick="openFlipbookReader('forca-streetwear')" class="px-4 py-3 rounded-xl border border-white/20 bg-white/5 text-left hover:border-camel hover:bg-white/10 transition-colors">
+                                    <span class="text-[10px] uppercase tracking-wider text-camel block">Flipbook 01</span>
+                                    <span class="text-xs text-alabaster font-medium">Forca Streetwear &amp; AI Drapes &rarr;</span>
+                                </button>
+                                <button onclick="openFlipbookReader('range-building')" class="px-4 py-3 rounded-xl border border-white/20 bg-white/5 text-left hover:border-camel hover:bg-white/10 transition-colors">
+                                    <span class="text-[10px] uppercase tracking-wider text-camel block">Flipbook 02</span>
+                                    <span class="text-xs text-alabaster font-medium">Range Building: Screen to Real &rarr;</span>
+                                </button>
+                                <button onclick="openFlipbookReader('summer-27')" class="px-4 py-3 rounded-xl border border-white/20 bg-white/5 text-left hover:border-camel hover:bg-white/10 transition-colors">
+                                    <span class="text-[10px] uppercase tracking-wider text-camel block">Flipbook 03</span>
+                                    <span class="text-xs text-alabaster font-medium">Summer ’27 Range Collection &rarr;</span>
+                                </button>
+                                <button onclick="openFlipbookReader('aw22-myntra-linesheets')" class="px-4 py-3 rounded-xl border border-white/20 bg-white/5 text-left hover:border-camel hover:bg-white/10 transition-colors">
+                                    <span class="text-[10px] uppercase tracking-wider text-camel block">Flipbooks 06 &amp; 07</span>
+                                    <span class="text-xs text-alabaster font-medium">Myntra Linesheets &amp; Print Vault &rarr;</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Print / Download CV Action -->
+                        <button onclick="openResumeModal()" class="w-full py-3.5 rounded-full bg-alabaster text-charcoal text-xs uppercase tracking-wide-caps font-semibold hover:bg-camel hover:text-white transition-colors">
+                            Open Printable Executive CV Sheet
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Colophon -->
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-alabaster/50">
+                <p>&copy; 2026 Riya Roy &mdash; Senior Menswear Designer &amp; Design Manager. All Rights Reserved.</p>
+                <p class="uppercase tracking-editorial text-[10px]">Crafted for Menswear Leadership &bull; Hosted on GitHub</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- =====================================================================
+         IN-PAGE ATELIER FLIPBOOK & LOOKBOOK READER MODAL
+    ====================================================================== -->
+    <div id="project-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-charcoal/90 backdrop-blur-md p-2 sm:p-5" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div id="reader-shell" class="bg-espresso text-alabaster w-full max-w-6xl rounded-2xl border border-white/15 shadow-2xl overflow-hidden flex flex-col h-[92vh] transition-all duration-300">
+            <!-- Luxury Atelier Reader Header -->
+            <div class="px-4 sm:px-6 py-3.5 bg-[#141414] border-b border-white/15 flex flex-wrap items-center justify-between gap-3 shrink-0">
+                <div class="min-w-0">
+                    <div class="flex items-center gap-2.5">
+                        <span id="modal-subtitle" class="text-[10px] uppercase tracking-editorial text-camel font-semibold truncate">Flipbook 01 / 09</span>
+                        <span class="text-white/25">&bull;</span>
+                        <span id="modal-brand" class="text-[10px] uppercase tracking-wider text-alabaster/70 truncate">Brand</span>
+                    </div>
+                    <h3 id="modal-title" class="font-serif text-xl sm:text-2xl font-medium text-alabaster truncate mt-0.5">Project Title</h3>
+                </div>
+
+                <!-- Reader Controls: View Mode, Book Navigation, Zoom, Fullscreen, Close -->
+                <div class="flex items-center gap-2 shrink-0">
+                    <!-- View Mode Switcher: Flipbook Reader vs Retail Brief -->
+                    <div class="inline-flex rounded-full bg-white/10 p-0.5 border border-white/10">
+                        <button id="tab-reader-btn" onclick="switchReaderPane('reader')" class="px-3.5 py-1.5 rounded-full text-[11px] uppercase tracking-wider font-medium bg-camel text-white transition-all">
+                            Flipbook Reader
+                        </button>
+                        <button id="tab-brief-btn" onclick="switchReaderPane('brief')" class="px-3.5 py-1.5 rounded-full text-[11px] uppercase tracking-wider font-medium text-alabaster/80 hover:text-white transition-all">
+                            Retail Brief
+                        </button>
+                    </div>
+
+                    <!-- Previous / Next Collection Book Navigation -->
+                    <div class="hidden md:flex items-center gap-1 border-l border-white/15 pl-2">
+                        <button onclick="navigateBook(-1)" title="Previous Collection Book" class="w-8 h-8 rounded-full border border-white/20 flex items-center justify-center text-alabaster hover:border-camel hover:text-camel transition-colors">
+                            &larr;
+                        </button>
+                        <button onclick="navigateBook(1)" title="Next Collection Book" class="w-8 h-8 rounded-full border border-white/20 flex items-center justify-center text-alabaster hover:border-camel hover:text-camel transition-colors">
+                            &rarr;
+                        </button>
+                    </div>
+
+                    <!-- Zoom Toggle -->
+                    <button id="zoom-toggle-btn" onclick="toggleReaderZoom()" title="Toggle Expanded Zoom" class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-white/20 text-[11px] uppercase tracking-wider text-alabaster/85 hover:border-camel hover:text-camel transition-colors">
+                        <span id="zoom-label">100%</span>
+                    </button>
+
+                    <!-- Fullscreen Toggle -->
+                    <button id="fullscreen-btn" onclick="toggleReaderFullscreen()" title="Toggle Fullscreen Reader" class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-white/20 text-[11px] uppercase tracking-wider text-alabaster/85 hover:border-camel hover:text-camel transition-colors">
+                        <span>Fullscreen</span>
+                    </button>
+
+                    <!-- Close Modal -->
+                    <button onclick="closeProjectModal()" aria-label="Close Flipbook Reader" class="w-9 h-9 rounded-full border border-white/25 flex items-center justify-center text-alabaster hover:bg-camel hover:border-camel transition-colors ml-1">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M6 18L18 6M6 6l12 12"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Multi-Document Volume Switcher Bar (Visible for Multi-PDF Books like 06 & 07) -->
+            <div id="volume-switcher-bar" class="hidden px-4 sm:px-6 py-2.5 bg-[#1E242B] border-b border-white/10 flex flex-wrap items-center justify-between gap-2 shrink-0">
+                <span class="text-[10px] uppercase tracking-editorial text-camel font-semibold">Select Volume / Lookbook:</span>
+                <div id="volume-tabs" class="flex flex-wrap items-center gap-2"></div>
+            </div>
+
+            <!-- PANE A: EMBEDDED INTERACTIVE FLIPBOOK / PDF READER -->
+            <div id="reader-pane" class="flex-1 flex flex-col bg-[#0F1114] relative overflow-hidden">
+                <!-- Loading Indicator Overlay -->
+                <div id="iframe-loader" class="absolute inset-0 flex flex-col items-center justify-center bg-[#141414] z-10 pointer-events-none transition-opacity duration-300">
+                    <div class="w-9 h-9 rounded-full border-2 border-camel border-t-transparent animate-spin mb-3"></div>
+                    <span class="text-[11px] uppercase tracking-editorial text-alabaster/80">Loading Interactive Lookbook Spreads...</span>
+                </div>
+
+                <!-- Scrollable / Zoomable Iframe Container -->
+                <div id="iframe-zoom-wrapper" class="flex-1 w-full h-full overflow-auto flex items-center justify-center">
+                    <iframe
+                        id="flipbook-iframe"
+                        src="about:blank"
+                        title="Interactive Menswear Lookbook Flipbook"
+                        class="w-full h-full border-0 transition-transform duration-300 origin-top"
+                        allow="autoplay; fullscreen; clipboard-read; clipboard-write"
+                        allowfullscreen
+                        loading="eager">
+                    </iframe>
+                </div>
+
+                <!-- Subtle On-Site Status & Fallback Bar -->
+                <div class="px-4 sm:px-6 py-2 bg-[#141414] border-t border-white/10 flex flex-wrap items-center justify-between gap-2 text-[11px] text-alabaster/65 shrink-0">
+                    <div class="flex items-center gap-2">
+                        <span class="w-1.5 h-1.5 rounded-full bg-camel"></span>
+                        <span id="reader-status-text">Viewing inside Riya Roy’s Atelier Reader &bull; Use page arrows or scroll to turn pages</span>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <button onclick="navigateBook(-1)" class="md:hidden text-camel hover:underline">&larr; Prev Book</button>
+                        <button onclick="navigateBook(1)" class="md:hidden text-camel hover:underline">Next Book &rarr;</button>
+                        <a id="fallback-direct-link" href="#" target="_blank" rel="noopener noreferrer" class="text-alabaster/55 hover:text-camel underline transition-colors">
+                            Trouble viewing embed? Open standalone tab &nearr;
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PANE B: RETAIL CASE BRIEF & PROCESS BREAKDOWN -->
+            <div id="brief-pane" class="hidden flex-1 overflow-y-auto bg-alabaster text-charcoal p-6 sm:p-10 space-y-8">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 pb-6 border-b border-hairline">
+                    <div class="md:col-span-2 space-y-3">
+                        <span class="text-xs uppercase tracking-wide-caps text-stone font-medium">Design &amp; Commercial Brief</span>
+                        <p id="modal-overview" class="text-sm sm:text-base text-charcoal/85 leading-relaxed"></p>
+                        <div class="pt-2">
+                            <button onclick="switchReaderPane('reader')" class="px-5 py-2.5 rounded-full bg-charcoal text-alabaster text-xs uppercase tracking-wide-caps font-medium hover:bg-camel transition-colors">
+                                &larr; Return to Interactive Flipbook
+                            </button>
+                        </div>
+                    </div>
+                    <div class="bg-cotton rounded-xl p-5 border border-hairline space-y-3">
+                        <div>
+                            <span class="text-[10px] uppercase tracking-editorial text-stone block">Role &amp; Leadership</span>
+                            <span id="modal-role" class="text-sm font-medium text-espresso"></span>
+                        </div>
+                        <div>
+                            <span class="text-[10px] uppercase tracking-editorial text-stone block">Key Deliverables</span>
+                            <span id="modal-deliverables" class="text-xs text-stone leading-relaxed block mt-0.5"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <span class="text-xs uppercase tracking-editorial text-camel font-semibold block mb-4">Atelier Process Breakdown</span>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4" id="modal-steps"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- =====================================================================
+         PRINTABLE / VIEWABLE EXECUTIVE CV MODAL
+    ====================================================================== -->
+    <div id="resume-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-charcoal/75 backdrop-blur-sm p-4 sm:p-6 overflow-y-auto" role="dialog" aria-modal="true" aria-label="Executive Curriculum Vitae">
+        <div class="bg-white text-charcoal w-full max-w-3xl rounded-2xl border border-hairline shadow-2xl overflow-hidden my-auto max-h-[90vh] flex flex-col">
+            <div class="px-6 sm:px-8 py-4 bg-espresso text-alabaster flex items-center justify-between gap-4 shrink-0 no-print">
+                <span class="text-xs uppercase tracking-editorial text-camel">Executive Dossier &bull; Curriculum Vitae</span>
+                <div class="flex items-center gap-3">
+                    <button onclick="window.print()" class="px-4 py-2 rounded-full bg-camel text-white text-xs uppercase tracking-wider font-medium hover:bg-terracotta transition-colors">
+                        Print / Save PDF
+                    </button>
+                    <button onclick="closeResumeModal()" aria-label="Close CV Modal" class="w-9 h-9 rounded-full border border-white/20 flex items-center justify-center text-alabaster hover:bg-white/10">
+                        &times;
+                    </button>
+                </div>
+            </div>
+
+            <div class="p-6 sm:p-10 overflow-y-auto space-y-6 text-sm">
+                <!-- CV Header -->
+                <div class="border-b-2 border-charcoal pb-5 flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+                    <div>
+                        <h2 class="font-serif text-4xl font-semibold tracking-wide text-charcoal">RIYA ROY</h2>
+                        <p class="text-xs uppercase tracking-editorial text-camel font-semibold mt-1">Senior Menswear Designer &amp; Assistant Design Manager (Knitwear)</p>
+                    </div>
+                    <div class="text-xs text-stone sm:text-right space-y-1">
+                        <p>Bangalore, India</p>
+                        <p>+91 8622040254</p>
+                        <p class="font-medium text-charcoal">Rhea.roy7@gmail.com</p>
+                    </div>
+                </div>
+
+                <!-- Summary -->
+                <div>
+                    <h4 class="text-xs uppercase tracking-editorial text-camel font-semibold mb-2">Executive Profile</h4>
+                    <p class="text-charcoal/85 leading-relaxed">
+                        Accomplished Menswear Designer &amp; Assistant Design Manager with 7.5+ years of experience driving apparel design, knitwear range architecture, trend forecasting, supplier networking, and retail visual merchandising for leading fashion houses (Lifestyle Pvt. Ltd., Myntra Jabong). Adept at blending traditional garment construction with AI-generated graphics, hyper-realistic model drapes, and AI-crafted runway storytelling.
+                    </p>
+                </div>
+
+                <!-- Experience Summary -->
+                <div>
+                    <h4 class="text-xs uppercase tracking-editorial text-camel font-semibold mb-3">Leadership &amp; Design Experience</h4>
+                    <div class="space-y-4">
+                        <div>
+                            <div class="flex justify-between font-semibold text-charcoal">
+                                <span>Lifestyle Pvt. Ltd. (Brand: Fame Forever) &mdash; Assistant Manager (Knitwear)</span>
+                                <span class="text-xs text-stone font-normal">July 2023 &ndash; Present | Bangalore</span>
+                            </div>
+                            <p class="text-xs text-charcoal/75 mt-1">Leading seasonal menswear knitwear ranges (interlock, French terry, waffle, pique, fleece), vendor development, fittings, catalogue shoot styling, and store planograms.</p>
+                        </div>
+                        <div>
+                            <div class="flex justify-between font-semibold text-charcoal">
+                                <span>Myntra Jabong (Brand: Mast &amp; Harbour) &mdash; Assistant Manager (Knitwear)</span>
+                                <span class="text-xs text-stone font-normal">March 2022 &ndash; June 2023 | Bangalore</span>
+                            </div>
+                            <p class="text-xs text-charcoal/75 mt-1">Directed e-commerce hero menswear capsules and graphic knitwear drops. Recipient of Myntra Best Design Concept Award (2022).</p>
+                        </div>
+                        <div>
+                            <div class="flex justify-between font-semibold text-charcoal">
+                                <span>Myntra Jabong (Brand: Mast &amp; Harbour) &mdash; Senior Designer (Knitwear)</span>
+                                <span class="text-xs text-stone font-normal">Dec 2020 &ndash; Feb 2022 | Bangalore</span>
+                            </div>
+                            <p class="text-xs text-charcoal/75 mt-1">Developed concept boards, tech packs, surface graphics, and lookbook styling for high-growth digital menswear lines.</p>
+                        </div>
+                        <div>
+                            <div class="flex justify-between font-semibold text-charcoal">
+                                <span>Logotech Clothing Pvt. Ltd. (Brand: Change) &mdash; Merchandiser &amp; Designer</span>
+                                <span class="text-xs text-stone font-normal">June 2019 &ndash; Nov 2020 | Kolkata</span>
+                            </div>
+                            <p class="text-xs text-charcoal/75 mt-1">Managed knitwear design, sampling, cost engineering, and factory production execution.</p>
+                        </div>
+                        <div>
+                            <div class="flex justify-between font-semibold text-charcoal">
+                                <span>Texport Syndicate Pvt. Ltd. &mdash; Design Intern</span>
+                                <span class="text-xs text-stone font-normal">June 2018 &ndash; July 2018 | Mumbai</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Education & Honors -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 pt-2 border-t border-hairline">
+                    <div>
+                        <h4 class="text-xs uppercase tracking-editorial text-camel font-semibold mb-2">Education</h4>
+                        <p class="font-semibold text-charcoal">National Institute of Fashion Technology (NIFT), Kolkata</p>
+                        <p class="text-xs text-stone">Bachelor of Fashion Design (7.8 CGPA) &bull; 2016&ndash;2019</p>
+                        <p class="font-semibold text-charcoal mt-2">G.D. Birla Centre for Education</p>
+                        <p class="text-xs text-stone">Intermediate / Class 12 (87%) &bull; 2014&ndash;2016</p>
+                    </div>
+                    <div>
+                        <h4 class="text-xs uppercase tracking-editorial text-camel font-semibold mb-2">Awards &amp; Core Expertise</h4>
+                        <p class="text-xs text-charcoal font-medium">&bull; MYNTRA &mdash; Best Design Concept Award, 2022</p>
+                        <p class="text-xs text-charcoal/80 mt-1">&bull; Garment Construction, Draping, Tech Packs, Fittings, Trend Forecasting, Planograms, Styling</p>
+                        <p class="text-xs text-charcoal/80 mt-1">&bull; Illustrator, Photoshop, CorelDRAW, InDesign, Midjourney, ChatGPT, Claude, Excel</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Subtle Editorial Toast Notification -->
+    <div id="editorial-toast" class="fixed bottom-6 right-6 z-50 transform translate-y-20 opacity-0 transition-all duration-300 pointer-events-none">
+        <div class="bg-charcoal text-alabaster px-5 py-3.5 rounded-full shadow-xl border border-camel/40 text-xs tracking-wide flex items-center gap-3">
+            <span class="w-2 h-2 rounded-full bg-camel"></span>
+            <span id="toast-message">Notification</span>
+        </div>
+    </div>
+
+    <!-- =====================================================================
+         JAVASCRIPT: IN-PAGE FLIPBOOK READER & LOOKBOOK DATA
+    ====================================================================== -->
+    <script>
+        // Ordered list of all 9 lookbooks for seamless Prev / Next book navigation
+        const bookOrder = [
+            'forca-streetwear',
+            'range-building',
+            'summer-27',
+            'stylecast-portfolio',
+            'summer-state-of-mind',
+            'aw22-myntra-linesheets',
+            'graphic-print-vault',
+            'nift-college',
+            'texport-internship'
+        ];
+
+        // Rich Lookbook Case Study Data Wired to Embedded Heyzine Flipbooks & Google Drive /preview Embeds
+        const collectionData = {
+            'forca-streetwear': {
+                subtitle: 'Book 01 / 09 • Interactive Flipbook',
+                title: 'Forca Streetwear Capsule & AI Drapes vs. Real Garments',
+                brand: 'Forca / Streetwear Capsule',
+                role: 'Senior Menswear Designer & Design Manager',
+                deliverables: 'AI Model Drapes, Graphic Direction, Side-by-Side Garment Comparison, Retail Drop Range',
+                overview: 'End-to-end streetwear range architecture comparing hyper-realistic AI-draped model simulations against physical production samples. Demonstrates how generative AI visualization accelerates buyer approvals, validates oversized jersey proportions, and reduces sampling waste.',
+                documents: [
+                    {
+                        label: 'Interactive Flipbook',
+                        embedUrl: 'https://heyzine.com/flip-book/5fd8a4fb42.html',
+                        directUrl: 'https://heyzine.com/flip-book/5fd8a4fb42.html'
+                    }
+                ],
+                steps: [
+                    { step: '01. Streetwear Concept & Graphics', detail: 'Developing bold graphic direction, typography placements, and oversized streetwear silhouettes tailored for modern menswear retail.' },
+                    { step: '02. Hyper-Realistic AI Draping', detail: 'Simulating authentic heavyweight cotton jersey folds, studio lighting, and on-model proportions to preview finished garments.' },
+                    { step: '03. Physical Sample Execution', detail: 'Translating approved digital concepts into real factory-produced pieces with accurate print hand-feel, rib tension, and wash finishes.' },
+                    { step: '04. Side-by-Side Retail Validation', detail: 'Demonstrating near-1:1 fidelity between AI concept drapes and final physical garments—accelerating retail speed-to-market.' }
+                ]
+            },
+            'range-building': {
+                subtitle: 'Book 02 / 09 • Interactive Flipbook',
+                title: 'Range Building: From On-Screen Concept to Real Developments',
+                brand: 'Commercial Menswear & Knitwear',
+                role: 'Assistant Manager — Knitwear & Range Architecture',
+                deliverables: 'CAD Line-Sheets, Tech Packs, Yarn-Dyed Fabric Boards, Physical Proto & Store-Ready Samples',
+                overview: 'Commercial assortment planning, digital flat sketches, colorway engineering, and bulk retail sampling execution—translating CAD boards into store-ready knitwear programs for retail buyers.',
+                documents: [
+                    {
+                        label: 'Interactive Flipbook',
+                        embedUrl: 'https://heyzine.com/flip-book/a60e3adc64.html',
+                        directUrl: 'https://heyzine.com/flip-book/a60e3adc64.html'
+                    }
+                ],
+                steps: [
+                    { step: '01. On-Screen Assortment Mapping', detail: 'Structuring core, fashion-core, and statement styles across price points, fits, and key menswear knitwear categories.' },
+                    { step: '02. Fabric & Yarn Engineering', detail: 'Matching digital colorways and stripe repeats to physical interlock, pique, French terry, and fleece mill developments.' },
+                    { step: '03. Tech Pack & Fit Precision', detail: 'Translating Illustrator flats into production-ready measurement specs, trim callouts, and live fit approvals.' },
+                    { step: '04. Store-Ready Sample Lineup', detail: 'Delivering cohesive physical collections ready for retail buyer sign-off, e-commerce shoots, and store planograms.' }
+                ]
+            },
+            'summer-27': {
+                subtitle: 'Book 03 / 09 • Interactive Flipbook',
+                title: 'Summer ’27 Collection — From Concept to Range Building',
+                brand: 'SS27 Menswear Direction',
+                role: 'Design Manager / Creative Direction',
+                deliverables: 'SS27 Trend Forecasting, Color Palette Curation, Silhouette Evolution, Capsule Line-Sheet',
+                overview: 'Forward-season menswear direction, knitwear surface stories, fabric boards, and balanced retail capsule architecture built for SS27 buying calendars.',
+                documents: [
+                    {
+                        label: 'Interactive Flipbook',
+                        embedUrl: 'https://heyzine.com/flip-book/c284f870b5.html',
+                        directUrl: 'https://heyzine.com/flip-book/c284f870b5.html'
+                    }
+                ],
+                steps: [
+                    { step: '01. Macro Trend & Consumer Insights', detail: 'Distilling global menswear runway shifts and warm-weather lifestyle needs into actionable retail design pillars.' },
+                    { step: '02. SS27 Color & Material Story', detail: 'Curating sun-washed neutrals, earthy terracotta/camel accents, and lightweight breathable cotton-linen and open-knit textures.' },
+                    { step: '03. Key Silhouette Evolution', detail: 'Updating relaxed resort polos, textured knit tees, and lightweight layering pieces for modern retail consumers.' },
+                    { step: '04. Commercial Capsule Architecture', detail: 'Organizing concepts into a balanced, buy-ready SS27 range engineered for strong retail sell-through.' }
+                ]
+            },
+            'stylecast-portfolio': {
+                subtitle: 'Book 04 / 09 • Digital Lookbook',
+                title: 'Stylecast Menswear Portfolio & Seasonal Concept Direction',
+                brand: 'Stylecast / Seasonal Menswear',
+                role: 'Senior Menswear Designer',
+                deliverables: 'Seasonal Concept Boards, Silhouette Direction, Graphic Placements, Retail Capsule Lineup',
+                overview: 'Trend-led menswear silhouettes, graphic placement engineering, and cohesive seasonal storytelling engineered for high-velocity retail drops.',
+                documents: [
+                    {
+                        label: 'Stylecast Lookbook',
+                        embedUrl: 'https://drive.google.com/file/d/1KzNvpKvMFU_JvmF1r0jN_PEz17RMva7G/preview',
+                        directUrl: 'https://drive.google.com/file/d/1KzNvpKvMFU_JvmF1r0jN_PEz17RMva7G/view'
+                    }
+                ],
+                steps: [
+                    { step: '01. Trend & Mood Curation', detail: 'Synthesizing youth and contemporary menswear references into clear seasonal design themes.' },
+                    { step: '02. Silhouette & Proportion Updates', detail: 'Refining shoulder drops, hem lengths, and collar constructions for modern retail relevance.' },
+                    { step: '03. Graphic Placement Engineering', detail: 'Balancing chest hits, back graphics, and tonal typography across core and fashion styles.' },
+                    { step: '04. Cohesive Drop Presentation', detail: 'Curating visual lookbooks built for buyer walk-throughs and merchandising alignment.' }
+                ]
+            },
+            'summer-state-of-mind': {
+                subtitle: 'Book 05 / 09 • Digital Lookbook',
+                title: 'Summer — A State of Mind (Resort & Warm-Weather Knitwear)',
+                brand: 'Resort & Warm-Weather Capsule',
+                role: 'Senior Menswear Designer & Design Manager',
+                deliverables: 'Breathable Jersey & Pique Developments, Washed Color Stories, Resort Knit Silhouettes',
+                overview: 'Warm-weather menswear capsule exploring breathable jersey structures, washed palettes, and relaxed resort proportions.',
+                documents: [
+                    {
+                        label: 'Summer Capsule Lookbook',
+                        embedUrl: 'https://drive.google.com/file/d/1cAYp3x_a3Y6oDsINydEksurnRZ1zOgoM/preview',
+                        directUrl: 'https://drive.google.com/file/d/1cAYp3x_a3Y6oDsINydEksurnRZ1zOgoM/view'
+                    }
+                ],
+                steps: [
+                    { step: '01. Resort Narrative & Palette', detail: 'Sun-bleached coastal neutrals paired with warm ochre, sage, and washed indigo tones.' },
+                    { step: '02. Breathable Knit Engineering', detail: 'Lightweight combed cotton single jerseys, open-mesh piques, and soft slub textures.' },
+                    { step: '03. Garment Wash & Hand-Feel', detail: 'Bio-enzyme and pigment wash treatments achieving lived-in summer softness.' },
+                    { step: '04. Relaxed Resort Styling', detail: 'Easy-draping camp collars, textured knit polos, and coordinated warm-weather sets.' }
+                ]
+            },
+            'aw22-myntra-linesheets': {
+                subtitle: 'Book 06 / 09 • Dual-Volume Linesheet Flipbook',
+                title: 'AW22 Menswear & Christmas T-Shirt Linesheets (Myntra — Mast & Harbour)',
+                brand: 'Myntra Jabong — Mast & Harbour',
+                role: 'Assistant Manager (Knitwear)',
+                deliverables: 'AW22 Flat Knit & Over-Dyed Polo Linesheets, Nautical Graphic Packs, Christmas Festive Capsule',
+                overview: 'Commercial e-commerce linesheets covering structured flat knits, garment over-dyed polos, nautical graphic packs, and festive capsule drops designed for Myntra’s flagship menswear brand Mast & Harbour.',
+                documents: [
+                    {
+                        label: 'Vol. I: AW22 Menswear Linesheet',
+                        embedUrl: 'https://drive.google.com/file/d/1-qOeqM0pI2wXEhRff1-QrAj_r1R5QmSc/preview',
+                        directUrl: 'https://drive.google.com/file/d/1-qOeqM0pI2wXEhRff1-QrAj_r1R5QmSc/view'
+                    },
+                    {
+                        label: 'Vol. II: Christmas T-Shirt Linesheet',
+                        embedUrl: 'https://drive.google.com/file/d/1iHC2LoAFRtRSPLwKZi_NNVY6IR5l2v_Y/preview',
+                        directUrl: 'https://drive.google.com/file/d/1iHC2LoAFRtRSPLwKZi_NNVY6IR5l2v_Y/view'
+                    }
+                ],
+                steps: [
+                    { step: '01. E-Commerce Assortment Depth', detail: 'Structuring high-converting SKU architectures across flat knits, polos, and graphic tees.' },
+                    { step: '02. Over-Dyed & Textured Finishes', detail: 'Garment over-dyed polos and structured knit collars engineered for strong digital thumbnail appeal.' },
+                    { step: '03. Nautical & Festive Capsules', detail: 'Targeted seasonal drops including maritime graphic packs and high-velocity Christmas capsules.' },
+                    { step: '04. Commercial Sell-Through Execution', detail: 'Delivered full CAD linesheets with colorway matrices, fabric specs, and pricing tiers.' }
+                ]
+            },
+            'graphic-print-vault': {
+                subtitle: 'Book 07 / 09 • 3-Volume Graphic & Design Vault',
+                title: 'Graphic Direction & Print Development Vault (Vol. I & II)',
+                brand: 'Menswear Graphic & Surface Archive',
+                role: 'Senior Designer & Assistant Manager',
+                deliverables: 'Placement Prints, Typography Chest Graphics, Wash Effects, Multi-Season Design Compendiums',
+                overview: 'Placement prints, typography-driven chest graphics, wash effects, and comprehensive menswear design archives spanning multiple retail seasons.',
+                documents: [
+                    {
+                        label: 'Vol. I: Graphic & Print Developments',
+                        embedUrl: 'https://drive.google.com/file/d/1hJ-92rT_VSKrdAGeLKdo_wzIzlcys8lS/preview',
+                        directUrl: 'https://drive.google.com/file/d/1hJ-92rT_VSKrdAGeLKdo_wzIzlcys8lS/view'
+                    },
+                    {
+                        label: 'Vol. II: Menswear Design Compendium A',
+                        embedUrl: 'https://drive.google.com/file/d/1juZx4ehpVg4cm30UcUyEIhI9r5rAVUaM/preview',
+                        directUrl: 'https://drive.google.com/file/d/1juZx4ehpVg4cm30UcUyEIhI9r5rAVUaM/view'
+                    },
+                    {
+                        label: 'Vol. III: Menswear Design Compendium B',
+                        embedUrl: 'https://drive.google.com/file/d/1m5t7v6J2KhDP4RNsA3dy252w1DFkjVP1/preview',
+                        directUrl: 'https://drive.google.com/file/d/1m5t7v6J2KhDP4RNsA3dy252w1DFkjVP1/view'
+                    }
+                ],
+                steps: [
+                    { step: '01. Typography & Varsity Graphics', detail: 'Original collegiate, heritage, and contemporary graphic lockups tailored for knitwear.' },
+                    { step: '02. Print Technique Specification', detail: 'High-density plastisol, puff ink, discharge, flock, and water-based soft-hand print callouts.' },
+                    { step: '03. Wash & Vintage Treatments', detail: 'Acid wash, enzyme distressed, and mineral-dyed ground pairings for dimensional character.' },
+                    { step: '04. Multi-Season Retail Compendium', detail: 'Comprehensive visual archive of developed menswear silhouettes and surface stories.' }
+                ]
+            },
+            'nift-college': {
+                subtitle: 'Book 08 / 09 • College Project & Academic Craft',
+                title: 'Vincent van Gogh: An Inspiration — From Art to Garments',
+                brand: 'National Institute of Fashion Technology, Kolkata',
+                role: 'College Design Project • B.F.Des (7.8 CGPA)',
+                deliverables: 'Van Gogh Art Research, Chromatic Moodboards (Sunflower Ochre & Cobalt), Impasto Surface Manipulation, Wearable Garment Translation',
+                overview: 'A NIFT Kolkata college design project translating Vincent van Gogh’s Post-Impressionist brushwork, impasto texture, and chromatic emotion into contemporary wearable garments—bridging fine art paintings, expressive textile manipulation, and silhouette construction.',
+                documents: [
+                    {
+                        label: 'Van Gogh College Project Flipbook',
+                        embedUrl: 'https://drive.google.com/file/d/1c-4asYM7ne7mxIfNCfxyQ9_CAJkSh2im/preview',
+                        directUrl: 'https://drive.google.com/file/d/1c-4asYM7ne7mxIfNCfxyQ9_CAJkSh2im/view'
+                    }
+                ],
+                steps: [
+                    { step: '01. Fine Art Research & Chromatic Study', detail: 'Analyzing Vincent van Gogh’s expressive brushwork, luminous sunflower ochres, and deep cobalt blues to build tactile color and mood boards.' },
+                    { step: '02. Impasto Surface & Textile Manipulation', detail: 'Translating swirling painterly strokes into three-dimensional fabric textures, pleating, surface ornamentation, and color blocking.' },
+                    { step: '03. Draping & Silhouette Development', detail: 'Exploring sculptural form and proportion on the dress form to bridge fine-art visual emotion with contemporary garment construction.' },
+                    { step: '04. From Art to Wearable Garments', detail: 'Executing finished studio ensembles and editorial lookbook documentation at NIFT Kolkata.' }
+                ]
+            },
+            'texport-internship': {
+                subtitle: 'Book 09 / 09 • Export House Industry Deck',
+                title: 'Export House Industry Internship — Texport Syndicate, Mumbai',
+                brand: 'Texport Syndicate Pvt. Ltd., Mumbai',
+                role: 'Apparel Design Intern',
+                deliverables: 'Knitwear Sampling, CAD Lab Workflows, Pattern Making, Embroidery, Laundry Finishes & Export Compliance',
+                overview: 'End-to-end apparel manufacturing exposure across knitwear sampling, CAD lab, pattern making, embroidery, laundry finishes, and bulk export compliance.',
+                documents: [
+                    {
+                        label: 'Internship Presentation Deck',
+                        embedUrl: 'https://drive.google.com/file/d/0B2NlOARSrhWhSmFmcVg4NkF6S2UxUUJtQ3pMaEotY19SQXN3/preview',
+                        directUrl: 'https://drive.google.com/file/d/0B2NlOARSrhWhSmFmcVg4NkF6S2UxUUJtQ3pMaEotY19SQXN3/view'
+                    }
+                ],
+                steps: [
+                    { step: '01. Buyer Briefs & CAD Lab', detail: 'Translating international buyer requirements into technical CAD flats and markers.' },
+                    { step: '02. Pattern Making & Sampling Room', detail: 'Hands-on tracking of proto, fit, and pre-production samples on the factory floor.' },
+                    { step: '03. Embroidery & Industrial Laundry', detail: 'Exposure to multi-head embroidery units and industrial garment washing treatments.' },
+                    { step: '04. Export Quality Compliance', detail: 'Understanding AQL inspection standards, fabric testing, and bulk export timelines.' }
+                ]
+            }
+        };
+
+        let currentBookId = 'forca-streetwear';
+        let currentDocIndex = 0;
+        let isZoomed = false;
+
+        // Filter Collections by Category
+        function filterCollections(category, btnElement) {
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                btn.classList.remove('bg-charcoal', 'text-alabaster');
+                btn.classList.add('bg-cotton', 'text-charcoal');
+            });
+            btnElement.classList.remove('bg-cotton', 'text-charcoal');
+            btnElement.classList.add('bg-charcoal', 'text-alabaster');
+
+            const cards = document.querySelectorAll('#collections-grid article');
+            cards.forEach(card => {
+                const categories = card.getAttribute('data-categories').split(' ');
+                if (category === 'all' || categories.includes(category)) {
+                    card.style.display = '';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+
+        // Open In-Page Flipbook & Lookbook Reader Modal
+        function openFlipbookReader(projectId, initialPane = 'reader', docIndex = 0) {
+            const data = collectionData[projectId];
+            if (!data) return;
+
+            currentBookId = projectId;
+            currentDocIndex = docIndex;
+
+            document.getElementById('modal-subtitle').textContent = data.subtitle;
+            document.getElementById('modal-brand').textContent = data.brand;
+            document.getElementById('modal-title').textContent = data.title;
+            document.getElementById('modal-overview').textContent = data.overview;
+            document.getElementById('modal-role').textContent = data.role;
+            document.getElementById('modal-deliverables').textContent = data.deliverables;
+
+            const stepsContainer = document.getElementById('modal-steps');
+            stepsContainer.innerHTML = data.steps.map(s => `
+                <div class="bg-white rounded-xl p-5 border border-hairline">
+                    <h4 class="font-serif text-lg font-semibold text-charcoal mb-1.5">${s.step}</h4>
+                    <p class="text-xs text-charcoal/75 leading-relaxed">${s.detail}</p>
+                </div>
+            `).join('');
+
+            // Build Multi-Document Switcher Bar if project contains multiple PDFs
+            const switcherBar = document.getElementById('volume-switcher-bar');
+            const volumeTabs = document.getElementById('volume-tabs');
+            if (data.documents.length > 1) {
+                switcherBar.classList.remove('hidden');
+                volumeTabs.innerHTML = data.documents.map((doc, idx) => `
+                    <button
+                        onclick="selectBookVolume(${idx})"
+                        class="vol-tab-btn px-3.5 py-1.5 rounded-full text-[11px] uppercase tracking-wider font-medium transition-all ${idx === docIndex ? 'bg-camel text-white' : 'bg-white/10 text-alabaster/80 hover:bg-white/20'}">
+                        ${doc.label}
+                    </button>
+                `).join('');
+            } else {
+                switcherBar.classList.add('hidden');
+                volumeTabs.innerHTML = '';
+            }
+
+            // Load the selected document into the embedded iframe
+            loadEmbedDocument(data.documents[docIndex]);
+
+            // Set active pane (Flipbook Reader vs Retail Brief)
+            switchReaderPane(initialPane);
+
+            const modal = document.getElementById('project-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            document.body.style.overflow = 'hidden';
+        }
+
+        // Switch between volumes inside a multi-PDF book
+        function selectBookVolume(docIndex) {
+            const data = collectionData[currentBookId];
+            if (!data || !data.documents[docIndex]) return;
+            currentDocIndex = docIndex;
+
+            document.querySelectorAll('.vol-tab-btn').forEach((btn, idx) => {
+                if (idx === docIndex) {
+                    btn.classList.remove('bg-white/10', 'text-alabaster/80');
+                    btn.classList.add('bg-camel', 'text-white');
+                } else {
+                    btn.classList.remove('bg-camel', 'text-white');
+                    btn.classList.add('bg-white/10', 'text-alabaster/80');
+                }
+            });
+
+            loadEmbedDocument(data.documents[docIndex]);
+            switchReaderPane('reader');
+        }
+
+        // Load URL into embedded iframe with smooth loading state
+        function loadEmbedDocument(docObj) {
+            const loader = document.getElementById('iframe-loader');
+            const iframe = document.getElementById('flipbook-iframe');
+            const fallbackLink = document.getElementById('fallback-direct-link');
+
+            loader.classList.remove('opacity-0');
+            fallbackLink.href = docObj.directUrl;
+
+            iframe.onload = () => {
+                loader.classList.add('opacity-0');
+            };
+            iframe.src = docObj.embedUrl;
+
+            // Safety fade-out after 2.4s even if cross-origin iframe delays onload
+            setTimeout(() => {
+                loader.classList.add('opacity-0');
+            }, 2400);
+        }
+
+        // Navigate seamlessly to Previous or Next Collection Book
+        function navigateBook(direction) {
+            const currentIndex = bookOrder.indexOf(currentBookId);
+            const nextIndex = (currentIndex + direction + bookOrder.length) % bookOrder.length;
+            openFlipbookReader(bookOrder[nextIndex], 'reader', 0);
+        }
+
+        // Switch between Embedded Flipbook Reader and Retail Brief inside modal
+        function switchReaderPane(pane) {
+            const readerPane = document.getElementById('reader-pane');
+            const briefPane = document.getElementById('brief-pane');
+            const readerBtn = document.getElementById('tab-reader-btn');
+            const briefBtn = document.getElementById('tab-brief-btn');
+
+            if (pane === 'reader') {
+                readerPane.classList.remove('hidden');
+                briefPane.classList.add('hidden');
+                readerBtn.classList.add('bg-camel', 'text-white');
+                readerBtn.classList.remove('text-alabaster/80');
+                briefBtn.classList.remove('bg-camel', 'text-white');
+                briefBtn.classList.add('text-alabaster/80');
+            } else {
+                briefPane.classList.remove('hidden');
+                readerPane.classList.add('hidden');
+                briefBtn.classList.add('bg-camel', 'text-white');
+                briefBtn.classList.remove('text-alabaster/80');
+                readerBtn.classList.remove('bg-camel', 'text-white');
+                readerBtn.classList.add('text-alabaster/80');
+            }
+        }
+
+        // Toggle Zoom inside Flipbook Reader
+        function toggleReaderZoom() {
+            const iframe = document.getElementById('flipbook-iframe');
+            const zoomLabel = document.getElementById('zoom-label');
+            isZoomed = !isZoomed;
+
+            if (isZoomed) {
+                iframe.style.transform = 'scale(1.28)';
+                iframe.style.width = '128%';
+                iframe.style.height = '128%';
+                zoomLabel.textContent = '128%';
+            } else {
+                iframe.style.transform = 'scale(1)';
+                iframe.style.width = '100%';
+                iframe.style.height = '100%';
+                zoomLabel.textContent = '100%';
+            }
+        }
+
+        // Toggle Fullscreen Mode for the Reader Shell
+        function toggleReaderFullscreen() {
+            const shell = document.getElementById('reader-shell');
+            if (!document.fullscreenElement) {
+                if (shell.requestFullscreen) {
+                    shell.requestFullscreen().catch(() => {
+                        shell.classList.toggle('max-w-6xl');
+                        shell.classList.toggle('max-w-full');
+                        shell.classList.toggle('h-[92vh]');
+                        shell.classList.toggle('h-[98vh]');
+                    });
+                }
+            } else {
+                if (document.exitFullscreen) {
+                    document.exitFullscreen();
+                }
+            }
+        }
+
+        function closeProjectModal() {
+            const modal = document.getElementById('project-modal');
+            const iframe = document.getElementById('flipbook-iframe');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            iframe.src = 'about:blank';
+            isZoomed = false;
+            iframe.style.transform = 'scale(1)';
+            iframe.style.width = '100%';
+            iframe.style.height = '100%';
+            document.getElementById('zoom-label').textContent = '100%';
+            document.body.style.overflow = '';
+            if (document.fullscreenElement && document.exitFullscreen) {
+                document.exitFullscreen().catch(() => {});
+            }
+        }
+
+        // Open / Close Printable CV Modal
+        function openResumeModal() {
+            const modal = document.getElementById('resume-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeResumeModal() {
+            const modal = document.getElementById('resume-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            document.body.style.overflow = '';
+        }
+
+        // Mobile Menu Toggle
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        }
+        document.getElementById('mobile-menu-btn').addEventListener('click', toggleMobileMenu);
+
+        // Copy Email to Clipboard (iFrame-safe fallback included)
+        function copyEmail() {
+            const email = 'Rhea.roy7@gmail.com';
+            const tempInput = document.createElement('input');
+            tempInput.value = email;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            try {
+                document.execCommand('copy');
+                showToast('Copied Rhea.roy7@gmail.com to clipboard');
+                const btn = document.getElementById('copy-email-btn');
+                btn.textContent = 'Copied';
+                setTimeout(() => { btn.textContent = 'Copy'; }, 2200);
+            } catch (err) {
+                showToast('Email: Rhea.roy7@gmail.com');
+            }
+            document.body.removeChild(tempInput);
+        }
+
+        // Editorial Toast Notification Helper
+        let toastTimeout;
+        function showToast(message) {
+            const toast = document.getElementById('editorial-toast');
+            document.getElementById('toast-message').textContent = message;
+            toast.classList.remove('translate-y-20', 'opacity-0');
+            toast.classList.add('translate-y-0', 'opacity-100');
+
+            clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                toast.classList.add('translate-y-20', 'opacity-0');
+                toast.classList.remove('translate-y-0', 'opacity-100');
+            }, 3400);
+        }
+
+        // Close modals on Escape key or backdrop click
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closeProjectModal();
+                closeResumeModal();
+            }
+        });
+        document.getElementById('project-modal').addEventListener('click', (e) => {
+            if (e.target.id === 'project-modal') closeProjectModal();
+        });
+        document.getElementById('resume-modal').addEventListener('click', (e) => {
+            if (e.target.id === 'resume-modal') closeResumeModal();
+        });
+
+        // Smooth IntersectionObserver Scroll Reveal
+        window.addEventListener('load', () => {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+        });
+    </script>
+</body>
+</html>
